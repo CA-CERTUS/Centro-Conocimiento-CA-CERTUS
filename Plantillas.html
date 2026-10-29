@@ -403,17 +403,17 @@ Encuentra aquí todos los speech utilizados por el canal de atención.
 <div class="grid">
 
 <div class="speech-card">
-<h3>Cambio de Correo</h3>
-<p>Plantilla de atención para actualización de correo.</p>
-<button onclick="abrirModal('📧 Cambio de Correo', 'correo')">
+<h3>Actualización de Datos</h3>
+<p>Recordar que solo se actualizan correo y celular.</p>
+<button onclick="abrirModal('🪪 Actualización de Datos', 'datos')">
 Ver Speech
 </button>
 </div>
 
 <div class="speech-card">
-<h3>Actualización de Datos</h3>
-<p>Información para actualización de datos personales.</p>
-<button onclick="abrirModal('🪪 Actualización de Datos', 'datos')">
+<h3>Devolución de Dinero</h3>
+<p>Informacion sobre la Devolución ya aprobada por facturación y caja.</p>
+<button onclick="abrirModal('💵 Devolución de Dinero', 'devo')">
 Ver Speech
 </button>
 </div>
@@ -421,7 +421,7 @@ Ver Speech
 <div class="speech-card">
 <h3>Constancia de Estudios</h3>
 <p>Procedimiento para emisión de constancias.</p>
-<button onclick="abrirModal('🎓 Matrícula Extemporánea', 'matricula')">
+<button onclick="abrirModal('🗞️ Constancia de Estudios', 'constanciaEst')">
 Ver Speech
 </button>
 </div>
@@ -429,7 +429,7 @@ Ver Speech
 <div class="speech-card">
 <h3>Información Académica</h3>
 <p>Consultas académicas generales.</p>
-<button onclick="abrirModal('👋 Bienvenida', 'bienvenida')">
+<button onclick="abrirModal('👋 Información Académica', 'academica')">
 Ver Speech
 </button>
 </div>
@@ -497,7 +497,7 @@ Ver Speech
 <div class="speech-card">
 <h3>Bienvenida</h3>
 <p>Mensaje de inicio de atención.</p>
-<button onclick="abrirModal()">
+<button onclick="abrirModal('👋 Bienvenida', 'bienvenida')">
 Ver Speech
 </button>
 </div>
@@ -595,7 +595,7 @@ const baseSpeeches = {
   cierre: `Gracias por comunicarte con el Canal de Atención de CERTUS. Que tengas un excelente día. ¡Hasta luego!`,
   correo: `Estimado estudiante:\n\n Para realizar el cambio de correo institucional, por favor envíanos una foto nítida de tu DNI por ambos lados y confírmanos el nuevo correo personal que deseas asociar.`,
   datos: `Estimado estudiante:\n\n La actualización de tus datos personales (teléfono, dirección, estado civil) se gestiona directamente a través de tu Campus Digital en la sección de 'Mis Datos'.`,
-  constancia: `Estimado estudiante:\n\n Las constancias de estudios se solicitan por el Campus Digital. El tiempo de entrega regular es de 3 a 5 días hábiles posteriores al pago del trámite.`,
+  constanciaEst: `Estimado estudiante:\n\n Las constancias de estudios se solicitan por el Campus Digital. El tiempo de entrega regular es de 3 a 5 días hábiles posteriores al pago del trámite.`,
   academica: `Estimado estudiante:\n\n Para revisar tu historial de notas, asistencias u horarios vigentes, recuerda que puedes ingresar las 24 horas del día a tu aplicación móvil CERTUS o vía web al Campus Digital.`,
   matricula: `Estimado estudiante:\n\n Te informamos que la matrícula extemporánea tiene un costo adicional según el tarifario vigente.\n\nPuedes realizar el proceso mediante Campus Digital dentro de las fechas habilitadas.\n\nSi tienes consultas adicionales estaremos encantados de ayudarte.\n\n Saludos cordiales.`,
   turno: `Estimado estudiante:\n\n Los traslados de turno están sujetos a la disponibilidad de vacantes en la carrera y ciclo correspondiente. Recuerda verificar las fechas límite en el calendario académico.`,
