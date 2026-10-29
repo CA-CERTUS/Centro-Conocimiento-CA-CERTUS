@@ -405,7 +405,7 @@ Encuentra aquí todos los speech utilizados por el canal de atención.
 <div class="speech-card">
 <h3>Cambio de Correo</h3>
 <p>Plantilla de atención para actualización de correo.</p>
-<button onclick="abrirModal()">
+<button onclick="abrirModal('📧 Cambio de Correo', 'correo')">
 Ver Speech
 </button>
 </div>
@@ -413,7 +413,7 @@ Ver Speech
 <div class="speech-card">
 <h3>Actualización de Datos</h3>
 <p>Información para actualización de datos personales.</p>
-<button onclick="abrirModal()">
+<button onclick="abrirModal('🪪 Actualización de Datos', 'datos')">
 Ver Speech
 </button>
 </div>
@@ -421,7 +421,7 @@ Ver Speech
 <div class="speech-card">
 <h3>Constancia de Estudios</h3>
 <p>Procedimiento para emisión de constancias.</p>
-<button onclick="abrirModal()">
+<button onclick="abrirModal('🎓 Matrícula Extemporánea', 'matricula')">
 Ver Speech
 </button>
 </div>
@@ -429,7 +429,7 @@ Ver Speech
 <div class="speech-card">
 <h3>Información Académica</h3>
 <p>Consultas académicas generales.</p>
-<button onclick="abrirModal()">
+<button onclick="abrirModal('👋 Bienvenida', 'bienvenida')">
 Ver Speech
 </button>
 </div>
@@ -589,47 +589,50 @@ Cerrar
 </div>
 
 <script>
+// Objeto que almacena de forma ordenada todos los speeches corporativos
+const baseSpeeches = {
+  bienvenida: `¡Hola! Bienvenido al Canal de Atención CERTUS. Mi nombre es Jeison Bardales, ¿en qué te puedo ayudar hoy? 🎓`,
+  cierre: `Gracias por comunicarte con el Canal de Atención de CERTUS. Que tengas un excelente día. ¡Hasta luego!`,
+  correo: `Estimado estudiante:\n\n Para realizar el cambio de correo institucional, por favor envíanos una foto nítida de tu DNI por ambos lados y confírmanos el nuevo correo personal que deseas asociar.`,
+  datos: `Estimado estudiante:\n\n La actualización de tus datos personales (teléfono, dirección, estado civil) se gestiona directamente a través de tu Campus Digital en la sección de 'Mis Datos'.`,
+  constancia: `Estimado estudiante:\n\n Las constancias de estudios se solicitan por el Campus Digital. El tiempo de entrega regular es de 3 a 5 días hábiles posteriores al pago del trámite.`,
+  academica: `Estimado estudiante:\n\n Para revisar tu historial de notas, asistencias u horarios vigentes, recuerda que puedes ingresar las 24 horas del día a tu aplicación móvil CERTUS o vía web al Campus Digital.`,
+  matricula: `Estimado estudiante:\n\n Te informamos que la matrícula extemporánea tiene un costo adicional según el tarifario vigente.\n\nPuedes realizar el proceso mediante Campus Digital dentro de las fechas habilitadas.\n\nSi tienes consultas adicionales estaremos encantados de ayudarte.\n\n Saludos cordiales.`,
+  turno: `Estimado estudiante:\n\n Los traslados de turno están sujetos a la disponibilidad de vacantes en la carrera y ciclo correspondiente. Recuerda verificar las fechas límite en el calendario académico.`,
+  sede: `Estimado estudiante:\n\n Para iniciar un trámite de cambio de sede, debes registrar tu solicitud en el Campus Digital. Ten en cuenta que la apertura de secciones depende del aforo mínimo requerido por la institución.`,
+  titulo: `Estimado estudiante:\n\n El proceso de titulación requiere la validación de tus créditos aprobados, constancia de egresado y el pago del derecho correspondiente. Los requisitos detallados te los enviaremos a tu correo institucional.`,
+  seguimiento: `Estimado estudiante:\n\n Te informamos que tu caso ya se encuentra escalado con el área académica correspondiente. Estamos haciendo el seguimiento respectivo para brindarte una respuesta a la brevedad.`,
+  observada: `Estimado estudiante:\n\n Tu solicitud ha sido observada debido a que los documentos adjuntos no están legibles. Por favor, vuelve a subirlos a la plataforma para continuar con tu trámite.`
+};
 
-function abrirModal(){
 
-document.getElementById(
-"modalSpeech"
-).style.display="flex";
-
+function abrirModal(titulo, claveSpeech) {
+  // Cambia dinámicamente el título del modal
+  document.querySelector("#modalSpeech h2").innerHTML = titulo;
+  
+  // Cambia dinámicamente el texto recuperándolo del objeto usando la clave
+  document.getElementById("textoSpeech").innerText = baseSpeeches[claveSpeech] || "Speech no configurado.";
+  
+  // Muestra el modal en pantalla
+  document.getElementById("modalSpeech").style.display = "flex";
 }
 
-function cerrarModal(){
-
-document.getElementById(
-"modalSpeech"
-).style.display="none";
-
+  
+function cerrarModal(){  
+document.getElementById("modalSpeech").style.display="none";
 }
 
 function copiarSpeech(){
-
-const texto =
-document.getElementById(
-"textoSpeech"
-).innerText;
-
+const texto = document.getElementById("textoSpeech").innerText;
 navigator.clipboard.writeText(texto);
 
-const toast =
-document.getElementById(
-"toast"
-);
-
+const toast = document.getElementById("toast");
 toast.style.display="block";
 
 setTimeout(() => {
-
 toast.style.display="none";
-
 },2000);
-
 }
-
 </script>
 
 </body>
