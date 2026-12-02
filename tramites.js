@@ -479,9 +479,86 @@ const tramites = [
     "contexto": "Al culminar tu carrera, puedes obtener el Grado de Bachiller Técnico y el Título Profesional Técnico. Estos reconocimientos impulsan tu perfil profesional, te permiten acceder a mejores oportunidades laborales, ampliar tus conocimientos y continuar con estudios de posgrado o convalidaciones."
   }
 ];
-tramites.push({id:'matricula',grupo:'academicos',titulo:'Matrícula Extemporánea',descripcion:'Matrícula fuera de fecha.'},
-{id:'correo',grupo:'varios',titulo:'Cambio de Correo',descripcion:'Plantilla de actualización de correo.'},
-{id:'bienvenida',grupo:'varios',titulo:'Bienvenida',descripcion:'Inicio de atención.',soloSpeech:true},
-{id:'seguimiento',grupo:'varios',titulo:'Seguimiento de Caso',descripcion:'Comunicación de seguimiento.',soloSpeech:true},
-{id:'observada',grupo:'varios',titulo:'Solicitud Observada',descripcion:'Comunicación de observaciones.',soloSpeech:true},
-{id:'cierre',grupo:'varios',titulo:'Cierre de Atención',descripcion:'Mensaje final de atención.',soloSpeech:true});
+
+tramites.push(
+
+    {
+        id: 'matricula',
+        grupo: 'academicos',
+        titulo: 'MATRÍCULA EXTEMPORÁNEA',
+        descripcion: 'Matrícula fuera de fecha.',
+        soloSpeech: true,
+        speech: `¡Hola! 😊
+
+Si no lograste matricularte dentro de las fechas establecidas, podemos revisar las opciones disponibles para continuar con tus estudios.
+
+Permítenos validar tu caso para brindarte mayor información sobre el proceso de matrícula extemporánea.`
+    },
+
+    {
+        id: 'correo',
+        grupo: 'varios',
+        titulo: 'CAMBIO DE CORREO',
+        descripcion: 'Actualización de correo.',
+        soloSpeech: true,
+        speech: `¡Hola! 😊
+
+Para ayudarte con la actualización de tu correo, necesitamos validar tus datos y el tipo de correo que deseas modificar.
+
+Por favor, confírmanos tu nuevo correo electrónico para orientarte con el procedimiento correspondiente.`
+    },
+
+    {
+        id: 'bienvenida',
+        grupo: 'varios',
+        titulo: 'BIENVENIDA',
+        descripcion: 'Inicio de atención.',
+        soloSpeech: true,
+        speech: `¡Hola! 👋
+
+Te damos la bienvenida al Canal de Atención CERTUS.
+
+Mi nombre es [Nombre del asesor], ¿en qué te puedo ayudar hoy? 🎓`
+    },
+
+    {
+        id: 'seguimiento',
+        grupo: 'varios',
+        titulo: 'SEGUIMIENTO DE CASO',
+        descripcion: 'Comunicación de seguimiento.',
+        soloSpeech: true,
+        speech: `Te comentamos que tu caso se encuentra derivado al área correspondiente.
+
+Estamos realizando el seguimiento respectivo para brindarte una respuesta.
+
+Agradecemos tu paciencia y comprensión. 💙`
+    },
+
+    {
+        id: 'observada',
+        grupo: 'varios',
+        titulo: 'SOLICITUD OBSERVADA',
+        descripcion: 'Comunicación de observaciones.',
+        soloSpeech: true,
+        speech: `Te informamos que tu solicitud presenta observaciones que deben ser subsanadas para continuar con el trámite.
+
+Por favor, revisa el detalle de la observación y realiza las correcciones correspondientes.
+
+Estamos para ayudarte. 😊`
+    },
+
+    {
+        id: 'cierre',
+        grupo: 'varios',
+        titulo: 'CIERRE DE ATENCIÓN',
+        descripcion: 'Mensaje final de atención.',
+        soloSpeech: true,
+        speech: `¡Gracias por comunicarte con el Canal de Atención CERTUS! 💙
+
+Esperamos haberte ayudado.
+
+¡Que tengas un excelente día!`
+    }
+
+);
+
