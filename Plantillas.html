@@ -33,20 +33,7 @@
 <dialog id="modalSpeech" class="modal" aria-labelledby="tituloModal"><div class="modal-content"><button class="close" onclick="cerrarModal()" aria-label="Cerrar">×</button><small id="categoriaModal"></small><h2 id="tituloModal"></h2><div class="metrics" id="metrics"><div class="metric"><small>Costo del trámite</small><strong id="costo"></strong></div><div class="metric"><small>Plazo de respuesta</small><strong id="plazo"></strong></div></div><div class="tabs"><button class="tab" id="tabInfo" onclick="mostrar('info')">Información del trámite</button><button class="tab" id="tabSpeech" onclick="mostrar('speech')">Speech de atención</button></div><div id="info" class="detail"></div><div id="speech" hidden><div id="textoSpeech" class="speech"></div><div class="actions"><button id="copiar" class="primary" onclick="copiarSpeech()">📋 Copiar Speech</button></div></div><div class="actions"><button class="secondary" onclick="cerrarModal()">Cerrar</button></div><p id="estado" role="status"></p></div></dialog>
 <script src="tramites.js"></script>
 <script>
-const baseSpeeches = {
-  bienvenida: `¡Hola! Bienvenido al Canal de Atención CERTUS. Mi nombre es Jeison Bardales, ¿en qué te puedo ayudar hoy? 🎓`,
-  cierre: `Gracias por comunicarte con el Canal de Atención de CERTUS. Que tengas un excelente día. ¡Hasta luego!`,
-  correo: `Estimado estudiante:\n\n Para realizar el cambio de correo institucional, por favor envíanos una foto nítida de tu DNI por ambos lados y confírmanos el nuevo correo personal que deseas asociar.`,
-  datos: `Estimado estudiante:\n\n La actualización de tus datos personales (teléfono, dirección, estado civil) se gestiona directamente a través de tu Campus Digital en la sección de 'Mis Datos'.`,
-  constanciaEst: `Estimado estudiante:\n\n Las constancias de estudios se solicitan por el Campus Digital. El tiempo de entrega regular es de 3 a 5 días hábiles posteriores al pago del trámite.`,
-  academica: `Estimado estudiante:\n\n Para revisar tu historial de notas, asistencias u horarios vigentes, recuerda que puedes ingresar las 24 horas del día a tu aplicación móvil CERTUS o vía web al Campus Digital.`,
-  matricula: `Estimado estudiante:\n\n Te informamos que la matrícula extemporánea tiene un costo adicional según el tarifario vigente.\n\nPuedes realizar el proceso mediante Campus Digital dentro de las fechas habilitadas.\n\nSi tienes consultas adicionales estaremos encantados de ayudarte.\n\n Saludos cordiales.`,
-  turno: `Estimado estudiante:\n\n Los traslados de turno están sujetos a la disponibilidad de vacantes en la carrera y ciclo correspondiente. Recuerda verificar las fechas límite en el calendario académico.`,
-  sede: `Estimado estudiante:\n\n Para iniciar un trámite de cambio de sede, debes registrar tu solicitud en el Campus Digital. Ten en cuenta que la apertura de secciones depende del aforo mínimo requerido por la institución.`,
-  titulo: `Estimado estudiante:\n\n El proceso de titulación requiere la validación de tus créditos aprobados, constancia de egresado y el pago del derecho correspondiente. Los requisitos detallados te los enviaremos a tu correo institucional.`,
-  seguimiento: `Estimado estudiante:\n\n Te informamos que tu caso ya se encuentra escalado con el área académica correspondiente. Estamos haciendo el seguimiento respectivo para brindarte una respuesta a la brevedad.`,
-  observada: `Estimado estudiante:\n\n Tu solicitud ha sido observada debido a que los documentos adjuntos no están legibles. Por favor, vuelve a subirlos a la plataforma para continuar con tu trámite.`
-};
+
 // CATÁLOGO: en el siguiente paso podremos mover estos datos a tramites.js.
 const grupos=[{id:'documentarios',titulo:'📂 Trámites documentarios',color:'#2563eb'},{id:'academicos',titulo:'🎓 Trámites académicos',color:'#059669'},{id:'varios',titulo:'📋 Trámites varios',color:'#9333ea'}];
 const $=id=>document.getElementById(id);const normal=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();let actual;
