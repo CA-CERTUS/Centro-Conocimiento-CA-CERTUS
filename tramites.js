@@ -27,7 +27,7 @@ const tramites = [
     ],
     "entrega": "Costo: S/ 55.00. Se envía a tu correo institucional (revisa bandeja de entrada y spam).",
     "portal": "https://intranet.certus.edu.pe/",
-    "texto": "¡Hola! Te compartimos la información del trámite constancia de egresado:\n\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/\n• Opción: Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Constancia de Egresado\n* Costo: S/ 55.00. Se envía a tu correo institucional (revisa bandeja de entrada y spam).\n\nRequisitos:\n-Estudiante debe haber aprobado todas sus cursos de la carrera.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 7 DÍAS HÁBILES"
+    "speech": "¡Hola! Te compartimos la información del trámite constancia de egresado:\n\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/\n• Opción: Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Constancia de Egresado\n* Costo: S/ 55.00. Se envía a tu correo institucional (revisa bandeja de entrada y spam).\n\nRequisitos:\n-Estudiante debe haber aprobado todas sus cursos de la carrera.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 7 DÍAS HÁBILES"
   },
   {
     "id": "excel2",
@@ -58,7 +58,7 @@ const tramites = [
     ],
     "entrega": "",
     "portal": "https://intranet.certus.edu.pe/",
-    "texto": "¡Hola! Te compartimos la información del trámite carta de presentación pre - profesional:\n\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/\n• Opción: Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Carta de Presentación Pre-Profesional\n* Costo: S/ 35.00. Ingresa datos de la empresa (RUC, Razón Social, destinatario)\n\nRequisitos:\n-Estudiante debe estar de I a VI Ciclo inscrito en el periodo académico vigente.\n-Envía la solicitud y hace el pago inmediatamente.\n-Número de meses para la Carta: Mínimo 3 meses, máximo 6 meses y puede solicitar varias cartas mientras esté estudiando.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 7 DÍAS HÁBILES"
+    "speech": "¡Hola! Te compartimos la información del trámite carta de presentación pre - profesional:\n\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/\n• Opción: Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Carta de Presentación Pre-Profesional\n* Costo: S/ 35.00. Ingresa datos de la empresa (RUC, Razón Social, destinatario)\n\nRequisitos:\n-Estudiante debe estar de I a VI Ciclo inscrito en el periodo académico vigente.\n-Envía la solicitud y hace el pago inmediatamente.\n-Número de meses para la Carta: Mínimo 3 meses, máximo 6 meses y puede solicitar varias cartas mientras esté estudiando.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 7 DÍAS HÁBILES"
   },
   {
     "id": "excel3",
@@ -88,7 +88,7 @@ const tramites = [
     ],
     "entrega": "Costo: S/ 55.00. Se envía a tu correo institucional.",
     "portal": "https://intranet.certus.edu.pe/",
-    "texto": "¡Hola! Te compartimos la información del trámite constancia de estudios:\n\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/ -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Constancia de estudio\n* Costo: S/ 55.00. Se envía a tu correo institucional.\n\nRequisitos:\n-Estudiante debe estar cursando un ciclo activo o si en caso esta retirado solicitar una constancia de estudios de ciclo terminado.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 7 DÍAS HÁBILES"
+    "speech": "¡Hola! Te compartimos la información del trámite constancia de estudios:\n\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/ -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Constancia de estudio\n* Costo: S/ 55.00. Se envía a tu correo institucional.\n\nRequisitos:\n-Estudiante debe estar cursando un ciclo activo o si en caso esta retirado solicitar una constancia de estudios de ciclo terminado.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 7 DÍAS HÁBILES"
   },
   {
     "id": "excel4",
@@ -119,7 +119,7 @@ const tramites = [
     ],
     "entrega": "",
     "portal": "https://intranet.certus.edu.pe/",
-    "texto": "¡Hola! Te compartimos la información del trámite carta de presentación profesional:\n\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/ -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Carta de Presentación Profesional\n* Costo: S/ 35.00. Ingresa datos de la empresa (RUC, Razón Social, destinatario)\n\nRequisitos:\n-Si es titulado NO se emite la carta de presentación Profesional. (como excepción podría darse solo 3 meses en caso esté en trámite su título)\n-Número de meses para la Carta: Mínimo 3 meses y máximo 12 meses.\n-Los egresados lo pueden solicitar en cualquier año.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 7 DÍAS HÁBILES"
+    "speech": "¡Hola! Te compartimos la información del trámite carta de presentación profesional:\n\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/ -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Carta de Presentación Profesional\n* Costo: S/ 35.00. Ingresa datos de la empresa (RUC, Razón Social, destinatario)\n\nRequisitos:\n-Si es titulado NO se emite la carta de presentación Profesional. (como excepción podría darse solo 3 meses en caso esté en trámite su título)\n-Número de meses para la Carta: Mínimo 3 meses y máximo 12 meses.\n-Los egresados lo pueden solicitar en cualquier año.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 7 DÍAS HÁBILES"
   },
   {
     "id": "excel5",
@@ -147,7 +147,7 @@ const tramites = [
     ],
     "entrega": "",
     "portal": "https://intranet.certus.edu.pe/",
-    "texto": "¡Hola! Te compartimos la información del trámite constancia de disciplina:\n\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/ -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Constancia de disciplina | Costo: S/ 55.00.\n\nRequisitos:\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 7 DÍAS HÁBILES"
+    "speech": "¡Hola! Te compartimos la información del trámite constancia de disciplina:\n\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/ -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Constancia de disciplina | Costo: S/ 55.00.\n\nRequisitos:\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 7 DÍAS HÁBILES"
   },
   {
     "id": "excel6",
@@ -176,7 +176,7 @@ const tramites = [
     ],
     "entrega": "",
     "portal": "https://intranet.certus.edu.pe/",
-    "texto": "¡Hola! Te compartimos la información del trámite constancia de matrícula:\n\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/ -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Constancia de Matricula | Costo: S/ 55.00.\n\nRequisitos:\n-Estudiante debe estar matriculado en el periodo académico para que requiera la Constancia, No debe haber solicitado el retiro o Reserva.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 7 DÍAS HÁBILES"
+    "speech": "¡Hola! Te compartimos la información del trámite constancia de matrícula:\n\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/ -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Constancia de Matricula | Costo: S/ 55.00.\n\nRequisitos:\n-Estudiante debe estar matriculado en el periodo académico para que requiera la Constancia, No debe haber solicitado el retiro o Reserva.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 7 DÍAS HÁBILES"
   },
   {
     "id": "excel7",
@@ -205,7 +205,7 @@ const tramites = [
     ],
     "entrega": "",
     "portal": "https://intranet.certus.edu.pe/",
-    "texto": "¡Hola! Te compartimos la información del trámite constancia de título en trámite - carreras:\n\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/ -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Constancia de título en trámite - Carreras | Costo: S/ 55.00.\n\nRequisitos:\n-Estudiante debe haber enviado sus documentos de titulación y estar en tramite.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 7 DÍAS HÁBILES"
+    "speech": "¡Hola! Te compartimos la información del trámite constancia de título en trámite - carreras:\n\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/ -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Constancia de título en trámite - Carreras | Costo: S/ 55.00.\n\nRequisitos:\n-Estudiante debe haber enviado sus documentos de titulación y estar en tramite.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 7 DÍAS HÁBILES"
   },
   {
     "id": "excel8",
@@ -234,7 +234,7 @@ const tramites = [
     ],
     "entrega": "",
     "portal": "https://intranet.certus.edu.pe/",
-    "texto": "¡Hola! Te compartimos la información del trámite constancia de bachiller en trámite - carreras:\n\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/ -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Constancia de bachiller en trámite - Carreras | Costo: S/ 55.00.\n\nRequisitos:\n-Estudiante debe haber enviado sus documentos de bachiller y estar en tramite.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 7 DÍAS HÁBILES"
+    "speech": "¡Hola! Te compartimos la información del trámite constancia de bachiller en trámite - carreras:\n\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/ -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Constancia de bachiller en trámite - Carreras | Costo: S/ 55.00.\n\nRequisitos:\n-Estudiante debe haber enviado sus documentos de bachiller y estar en tramite.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 7 DÍAS HÁBILES"
   },
   {
     "id": "excel9",
@@ -263,7 +263,7 @@ const tramites = [
     ],
     "entrega": "",
     "portal": "https://intranet.certus.edu.pe/",
-    "texto": "¡Hola! Te compartimos la información del trámite constancia de tercio, quinto, décimo superior:\n\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/ -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Constancia de tercio, quinto, décimo superior – Carrera | Costo: S/ 55.00.\n\nRequisitos:\n-Estudiante debe estar dentro de la lista del TERCIO, QUINTO, DÉCIMO SUPERIOR.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 7 DÍAS HÁBILES"
+    "speech": "¡Hola! Te compartimos la información del trámite constancia de tercio, quinto, décimo superior:\n\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/ -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Constancia de tercio, quinto, décimo superior – Carrera | Costo: S/ 55.00.\n\nRequisitos:\n-Estudiante debe estar dentro de la lista del TERCIO, QUINTO, DÉCIMO SUPERIOR.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 7 DÍAS HÁBILES"
   },
   {
     "id": "excel10",
@@ -292,7 +292,7 @@ const tramites = [
     ],
     "entrega": "",
     "portal": "https://intranet.certus.edu.pe/",
-    "texto": "¡Hola! Te compartimos la información del trámite consolidado de notas:\n\n• Portal Certus -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes -> Documentario -> Consolidado de notas – CARRERAS\n* Costo: S/ 45.00 por ciclo (Paquete 6 ciclos: S/ 240.00). Selecciona los semestres (I al VI ciclo).\n\nRequisitos:\n-Estudiante debe haber culminado un ciclo completo para solicitar el consolidado de notas\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 7 DÍAS HÁBILES"
+    "speech": "¡Hola! Te compartimos la información del trámite consolidado de notas:\n\n• Portal Certus -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes -> Documentario -> Consolidado de notas – CARRERAS\n* Costo: S/ 45.00 por ciclo (Paquete 6 ciclos: S/ 240.00). Selecciona los semestres (I al VI ciclo).\n\nRequisitos:\n-Estudiante debe haber culminado un ciclo completo para solicitar el consolidado de notas\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 7 DÍAS HÁBILES"
   },
   {
     "id": "excel11",
@@ -320,7 +320,7 @@ const tramites = [
     ],
     "entrega": "",
     "portal": "https://intranet.certus.edu.pe/",
-    "texto": "¡Hola! Te compartimos la información del trámite visado de sílabos - carreras:\n\n• Portal Certus -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes -> Documentario -> Visado de sílabos – Carreras\n* Costo: S/ 45.00 por ciclo (Paquete 6 ciclos: S/ 240.00). Selecciona los semestres (I al VI ciclo).\n\nRequisitos:\n-Estudiante debe haber culminado un ciclo completo para solicitar los sílabos.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 7 DÍAS HÁBILES"
+    "speech": "¡Hola! Te compartimos la información del trámite visado de sílabos - carreras:\n\n• Portal Certus -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes -> Documentario -> Visado de sílabos – Carreras\n* Costo: S/ 45.00 por ciclo (Paquete 6 ciclos: S/ 240.00). Selecciona los semestres (I al VI ciclo).\n\nRequisitos:\n-Estudiante debe haber culminado un ciclo completo para solicitar los sílabos.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 7 DÍAS HÁBILES"
   },
   {
     "id": "excel12",
@@ -352,7 +352,7 @@ const tramites = [
     ],
     "entrega": "Entrega física en sede (SJL, SURCO, NORTE, AREQUIPA o ATE).",
     "portal": "https://intranet.certus.edu.pe/",
-    "texto": "¡Hola! Te compartimos la información del trámite certificado de estudios minedu - carrera:\n\n• Portal Certus -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes -> Documentario -> Certificado de estudios MINEDU – Carrera\n* Costo: S/ 90.00 por ciclo (Paquete 6 ciclos: S/ 480.00). \n* Entrega física en sede (SJL, SURCO, NORTE, AREQUIPA o ATE). \n*Indicar el tipo de trámite (Perú o el extranjero).\n*Documento se entrega el físico\n\nRequisitos:\n-Estudiante debe haber culminado un ciclo completo o toda la carrera. \n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Si lo quiere recoger un Apoderado requiere carta poder simple y copias de DNI.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 7 DÍAS HÁBILES\n(Validación)\n+\n15 DÍAS HÁBILES\n(Emisión física)"
+    "speech": "¡Hola! Te compartimos la información del trámite certificado de estudios minedu - carrera:\n\n• Portal Certus -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes -> Documentario -> Certificado de estudios MINEDU – Carrera\n* Costo: S/ 90.00 por ciclo (Paquete 6 ciclos: S/ 480.00). \n* Entrega física en sede (SJL, SURCO, NORTE, AREQUIPA o ATE). \n*Indicar el tipo de trámite (Perú o el extranjero).\n*Documento se entrega el físico\n\nRequisitos:\n-Estudiante debe haber culminado un ciclo completo o toda la carrera. \n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Si lo quiere recoger un Apoderado requiere carta poder simple y copias de DNI.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 7 DÍAS HÁBILES\n(Validación)\n+\n15 DÍAS HÁBILES\n(Emisión física)"
   },
   {
     "id": "excel13",
@@ -379,7 +379,7 @@ const tramites = [
     ],
     "entrega": "Costo: S/ 55.00. Se envía a tu correo institucional.",
     "portal": "https://intranet.certus.edu.pe/",
-    "texto": "¡Hola! Te compartimos la información del trámite duplicado de certificaciones - pec:\n\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/ -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Duplicado de certificaciones – PEC\n* Costo: S/ 55.00. Se envía a tu correo institucional.\n\nRequisitos:\n-Estudiante debe haber culminado el curso corto de manera aprobatoria.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n\nPlazo estimado de respuesta: 15 DÍAS HÁBILES"
+    "speech": "¡Hola! Te compartimos la información del trámite duplicado de certificaciones - pec:\n\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/ -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Duplicado de certificaciones – PEC\n* Costo: S/ 55.00. Se envía a tu correo institucional.\n\nRequisitos:\n-Estudiante debe haber culminado el curso corto de manera aprobatoria.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n\nPlazo estimado de respuesta: 15 DÍAS HÁBILES"
   },
   {
     "id": "excel14",
@@ -406,7 +406,7 @@ const tramites = [
     ],
     "entrega": "Costo: S/ 25.00. Respuesta notificada directamente a tu correo institucional.",
     "portal": "https://intranet.certus.edu.pe/",
-    "texto": "¡Hola! Te compartimos la información del trámite carta de cobranzas - no adeudo:\n\n• Portal Certus -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes -> Documentario -> Tema: Carta de Cobranzas - No Adeudo\n* Costo: S/ 25.00. Respuesta notificada directamente a tu correo institucional.\n\nRequisitos:\n-Estudiante no debe tener deuda.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 5 DÍAS HÁBILES"
+    "speech": "¡Hola! Te compartimos la información del trámite carta de cobranzas - no adeudo:\n\n• Portal Certus -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes -> Documentario -> Tema: Carta de Cobranzas - No Adeudo\n* Costo: S/ 25.00. Respuesta notificada directamente a tu correo institucional.\n\nRequisitos:\n-Estudiante no debe tener deuda.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 5 DÍAS HÁBILES"
   },
   {
     "id": "excel15",
@@ -435,7 +435,7 @@ const tramites = [
     ],
     "entrega": "Entrega física en sedes autorizadas: Surco, Norte o Arequipa (registrar celular de contacto).",
     "portal": "https://intranet.certus.edu.pe/",
-    "texto": "¡Hola! Te compartimos la información del trámite emisión de certificado modular - carreras:\n\n• Portal Certus -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes -> Documentario -> Tema: Certificado Modular\n* Costo: S/ 75.00 por cada módulo (cada 2 ciclos completados). \n* Entrega física en sedes autorizadas: Surco, Norte o Arequipa (registrar celular de contacto).\n\nRequisitos:\n-Estudiante debe haber culminado 2 ciclos consecutivos completos.\n-Envía la solicitud y tiene que esperar la respuesta para hacer el pago.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 30 DÍAS HÁBILES"
+    "speech": "¡Hola! Te compartimos la información del trámite emisión de certificado modular - carreras:\n\n• Portal Certus -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes -> Documentario -> Tema: Certificado Modular\n* Costo: S/ 75.00 por cada módulo (cada 2 ciclos completados). \n* Entrega física en sedes autorizadas: Surco, Norte o Arequipa (registrar celular de contacto).\n\nRequisitos:\n-Estudiante debe haber culminado 2 ciclos consecutivos completos.\n-Envía la solicitud y tiene que esperar la respuesta para hacer el pago.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n\nPlazo estimado de respuesta: 30 DÍAS HÁBILES"
   },
   {
     "id": "excel16",
@@ -460,7 +460,7 @@ const tramites = [
     ],
     "entrega": "",
     "portal": "https://intranet.certus.edu.pe/",
-    "texto": "¡Hola! Te compartimos la información del trámite solicitud de cursos adicionales (ampliación de créditos):\n\n• Portal Certus -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes -> Matrícula -> Tema: Solicitud de Cursos Adicionales (Ampliación de Créditos)\n* Límite: Máximo 1 unidad didáctica por periodo lectivo, sujeto a disponibilidad de vacantes.\n* Impacto financiero: Incrementa el costo de las cuotas de pensión desde la 2da hasta la última cuota del ciclo vigente.\n\nRequisitos:\n-Estudiante debe haberse inscrito al ciclo vigente\n-Estar al día en sus pagos\n\nPlazo estimado de respuesta: SUJETO A EVALUACIÓN"
+    "speech": "¡Hola! Te compartimos la información del trámite solicitud de cursos adicionales (ampliación de créditos):\n\n• Portal Certus -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes -> Matrícula -> Tema: Solicitud de Cursos Adicionales (Ampliación de Créditos)\n* Límite: Máximo 1 unidad didáctica por periodo lectivo, sujeto a disponibilidad de vacantes.\n* Impacto financiero: Incrementa el costo de las cuotas de pensión desde la 2da hasta la última cuota del ciclo vigente.\n\nRequisitos:\n-Estudiante debe haberse inscrito al ciclo vigente\n-Estar al día en sus pagos\n\nPlazo estimado de respuesta: SUJETO A EVALUACIÓN"
   },
   {
     "id": "excel17",
