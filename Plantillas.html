@@ -33,4 +33,17 @@ function mostrar(tab){$('info').hidden=tab!=='info';$('speech').hidden=tab!=='sp
 function cerrarModal(){$('modalSpeech').close()}
 async function copiarSpeech(){try{await navigator.clipboard.writeText($('textoSpeech').textContent);$('estado').textContent='✅ Speech copiado'}catch(e){$('estado').textContent='No se pudo copiar automáticamente. Selecciona el texto y cópialo manualmente.'}}
 $('buscar').addEventListener('input',render);render();
+// Cerrar popup al hacer clic fuera del cuadro
+document.getElementById("modalSpeech").addEventListener("click", function(e) {
+    if (e.target === this) {
+        cerrarModal();
+    }
+});
+
+// Cerrar popup con la tecla Escape
+document.addEventListener("keydown", function(e) {
+    if (e.key === "Escape") {
+        cerrarModal();
+    }
+});
 </script></body></html>
