@@ -1,7 +1,7 @@
 const tramites = [
   {
     "id": "excel1",
-    "titulo": "CONSTANCIA DE EGRESADO",
+    "titulo": "Constancia de Egresado",
     "grupo": "documentarios",
     "descripcion": "Acreditación laboral: Valida formalmente la finalización de tus estudios ante empresas y áreas de Selección/Recursos Humanos mientras tramitas tu título o diploma.",
     "original": "📌 ¿Cual es el uso?:\n• Acreditación laboral: Valida formalmente la finalización de tus estudios ante empresas y áreas de Selección/Recursos Humanos mientras tramitas tu título o diploma.\n• Postulación a posgrados: Es un requisito fundamental para inscribirse en maestrías, diplomados o programas de especialización académica.\n• Gestiones administrativas: Permite realizar trámites institucionales o de colegiatura profesional que requieran demostrar la condición de egresado.\n\n📌 Ruta para solicitarlo:\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/\n• Opción: Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Constancia de Egresado\n* Costo: S/ 55.00. Se envía a tu correo institucional (revisa bandeja de entrada y spam). \n\nREQUISITOS IMPORTANTES: \n\n-Estudiante debe haber aprobado todas sus cursos de la carrera.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)",
@@ -31,7 +31,7 @@ const tramites = [
   },
   {
     "id": "excel2",
-    "titulo": "CARTA DE PRESENTACIÓN PRE - PROFESIONAL",
+    "titulo": "Carta de Presentación Pre-Profesional",
     "grupo": "documentarios",
     "descripcion": "Acreditación académica ante empleadores: Presenta de manera oficial al estudiante ante una empresa u organización para la realización de Prácticas Pre-Profesionales.",
     "original": "📌 ¿Cual es el uso?:\n• Acreditación académica ante empleadores: Presenta de manera oficial al estudiante ante una empresa u organización para la realización de Prácticas Pre-Profesionales.\n• Formalización de convenios de prácticas: Funciona como requisito previo indispensable para la emisión del Convenio o Plan de Prácticas Pre-Profesionales conforme a ley.\n• Respaldo institucional: Certifica que el estudiante se encuentra apto académicamente para desarrollar actividades formativas afines a su carrera laboral.\n\n📌 Ruta para solicitarlo:\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/\n• Opción: Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Carta de Presentación Pre-Profesional\n* Costo: S/ 35.00. Ingresa datos de la empresa (RUC, Razón Social, destinatario) \n\nREQUISITOS IMPORTANTES: \n\n-Estudiante debe estar de I a VI Ciclo inscrito en el periodo académico vigente.\n-Envía la solicitud y hace el pago inmediatamente.\n-Número de meses para la Carta: Mínimo 3 meses, máximo 6 meses y puede solicitar varias cartas mientras esté estudiando.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)",
@@ -62,7 +62,7 @@ const tramites = [
   },
   {
     "id": "excel3",
-    "titulo": "CONSTANCIA DE ESTUDIOS",
+    "titulo": "Constancia de Estudio en Curso",
     "grupo": "documentarios",
     "descripcion": "Acreditación laboral: Demuestra formalmente ante tu centro de trabajo tu horario lectivo y condición de estudiante para solicitar permisos o licencias laborales.",
     "original": "📌 ¿Cual es el uso?:\n• Acreditación laboral: Demuestra formalmente ante tu centro de trabajo tu horario lectivo y condición de estudiante para solicitar permisos o licencias laborales.\n• Trámites de salud y seguro: Sirve como sustento indispensable para la afiliación o continuidad en el seguro médico de tus padres o ESSALUD.\n• Gestiones personales y beneficios: Requerida para asignación familiar, becas, créditos educativos, visados o convenios institucionales.\n• Acreditación de alumno regular: Certifica que te encuentras matriculado en el periodo académico vigente.\n\n📌 Ruta para solicitarlo:\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/ -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Constancia de estudio\n* Costo: S/ 55.00. Se envía a tu correo institucional.\n\nREQUISITOS IMPORTANTES: \n\n-Estudiante debe estar cursando un ciclo activo o si en caso esta retirado solicitar una constancia de estudios de ciclo terminado.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)",
@@ -92,7 +92,7 @@ const tramites = [
   },
   {
     "id": "excel4",
-    "titulo": "CARTA DE PRESENTACIÓN PROFESIONAL",
+    "titulo": "Carta de Presentación Profesional",
     "grupo": "documentarios",
     "descripcion": "Acreditación formal ante empleadores: Presenta de manera oficial al egresado o graduado ante una empresa u organización para la realización de Prácticas Profesionales o inserción laboral formal.",
     "original": "📌  ¿Cual es el uso?:\n• Acreditación formal ante empleadores: Presenta de manera oficial al egresado o graduado ante una empresa u organización para la realización de Prácticas Profesionales o inserción laboral formal.\n• Formalización de convenios de prácticas profesionales: Requisito previo indispensable para la suscripción del Convenio de Prácticas Profesionales según ley.\n• Respaldo institucional de egreso: Certifica que el solicitante ha culminado sus estudios y cuenta con el perfil apto para funciones afines a su especialidad.\n\n📌 Ruta para solicitarlo:\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/ -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Carta de Presentación Profesional\n* Costo: S/ 35.00. Ingresa datos de la empresa (RUC, Razón Social, destinatario) \n\nREQUISITOS IMPORTANTES: \n\n-Si es titulado NO se emite la carta de presentación Profesional. (como excepción podría darse solo 3 meses en caso esté en trámite su título)\n-Número de meses para la Carta: Mínimo 3 meses y máximo 12 meses.\n-Los egresados lo pueden solicitar en cualquier año.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)",
@@ -123,7 +123,7 @@ const tramites = [
   },
   {
     "id": "excel5",
-    "titulo": "CONSTANCIA DE DISCIPLINA",
+    "titulo": "Constancia de Disciplina",
     "grupo": "documentarios",
     "descripcion": "Acreditación de buena conducta: Certifica oficialmente que no registras sanciones disciplinarias, faltas al reglamento ni antecedentes éticos negativos.",
     "original": "📌  ¿Cual es el uso?:\n• Acreditación de buena conducta: Certifica oficialmente que no registras sanciones disciplinarias, faltas al reglamento ni antecedentes éticos negativos.\n• Traslados o postulaciones externas: Solicitada por otras instituciones educativas superiores en procesos de traslado externo o convalidación.\n• Postulaciones laborales y sector público: Requerida en selección de personal, prácticas en el Estado, Fuerzas Armadas y Policía Nacional.\n• Postulación a becas e intercambios: Requisito ético para intercambios internacionales o becas gubernamentales (PRONABEC, etc.).\n\n📌 Ruta para solicitarlo:\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/ -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Constancia de disciplina | Costo: S/ 55.00.\n\nREQUISITOS IMPORTANTES: \n\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)",
@@ -151,7 +151,7 @@ const tramites = [
   },
   {
     "id": "excel6",
-    "titulo": "CONSTANCIA DE MATRÍCULA",
+    "titulo": "Constancia de Matrícula",
     "grupo": "documentarios",
     "descripcion": "Acreditación formal de inscripción: Certifica detalladamente que la matrícula ha sido procesada conforme al reglamento para el periodo lectivo actual.",
     "original": "📌  ¿Cual es el uso?:\n• Acreditación formal de inscripción: Certifica detalladamente que la matrícula ha sido procesada conforme al reglamento para el periodo lectivo actual.\n• Sustento de carga académica y cursos: Comprobante oficial ante empleadores, programas social-educativos o entidades financieras.\n• Trámites administrativos y convenios: Requisito para renovación de financiamiento educativo, cobro de subsidios familiares o seguro estudiantil.\n• Respaldo de registro institucional: Confirma la conformidad del registro de cursos asignados.\n\n📌 Ruta para solicitarlo:\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/ -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Constancia de Matricula | Costo: S/ 55.00.\n\nREQUISITOS IMPORTANTES: \n\n-Estudiante debe estar matriculado en el periodo académico para que requiera la Constancia, No debe haber solicitado el retiro o Reserva.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)",
@@ -180,7 +180,7 @@ const tramites = [
   },
   {
     "id": "excel7",
-    "titulo": "CONSTANCIA DE TÍTULO EN TRÁMITE - CARRERAS",
+    "titulo": "Constancia de Título en Trámite - Carreras",
     "grupo": "documentarios",
     "descripcion": "Sustento laboral inmediato: Acredita ante tu empleador o en convocatorias que ya cumpliste todos los requisitos y tu Título Profesional está en emisión.",
     "original": "📌  ¿Cual es el uso?:\n• Sustento laboral inmediato: Acredita ante tu empleador o en convocatorias que ya cumpliste todos los requisitos y tu Título Profesional está en emisión.\n• Postulación a concursos públicos: Documento probatorio ante entidades del Estado (SERVIR, ministerios, municipalidades) mientras se registra en SUNEDU o MINEDU.\n• Colegiación profesional: Permite iniciar o agilizar trámites preliminares ante el colegio profesional de tu especialidad.\n• Trámites institucionales y de posgrado: Constancia provisional para inscripciones en posgrados o maestrías con plazo de regularización.\n\n📌 Ruta para solicitarlo:\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/ -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Constancia de título en trámite - Carreras | Costo: S/ 55.00.\n\nREQUISITOS IMPORTANTES: \n\n-Estudiante debe haber enviado sus documentos de titulación y estar en tramite.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)",
@@ -209,7 +209,7 @@ const tramites = [
   },
   {
     "id": "excel8",
-    "titulo": "CONSTANCIA DE BACHILLER EN TRÁMITE - CARRERAS",
+    "titulo": "Constancia de Bachiller en trámite - Carreras",
     "grupo": "documentarios",
     "descripcion": "Acreditación de grado académico en curso: Certifica que completaste el expediente y requisitos para el Grado de Bachiller y está en proceso oficial de emisión y registro.",
     "original": "📌  ¿Cual es el uso?:\n• Acreditación de grado académico en curso: Certifica que completaste el expediente y requisitos para el Grado de Bachiller y está en proceso oficial de emisión y registro.\n• Postulación laboral y ascensos: Respaldo legal y administrativo ante empresas que exigen la condición de Bachiller como requisito mínimo.\n• Inscripción a posgrados y diplomados: Permite tramitar admisión condicional a maestrías o especializaciones mientras se expide el diploma físico.\n• Trámites institucionales y de titulación: Sustento interno para iniciar trámites posteriores de titulación profesional.\n\n📌 Ruta para solicitarlo:\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/ -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Constancia de bachiller en trámite - Carreras | Costo: S/ 55.00.\n\nREQUISITOS IMPORTANTES: \n\n-Estudiante debe haber enviado sus documentos de bachiller y estar en tramite.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)",
@@ -238,7 +238,7 @@ const tramites = [
   },
   {
     "id": "excel9",
-    "titulo": "CONSTANCIA DE TERCIO, QUINTO, DÉCIMO SUPERIOR",
+    "titulo": "Constancia de Tercio, quinto, décimo superior",
     "grupo": "documentarios",
     "descripcion": "Acreditación de excelencia académica: Certifica oficialmente que te ubicas dentro de los mejores promedios ponderados de tu promoción o carrera.",
     "original": "📌  ¿Cual es el uso?:\n• Acreditación de excelencia académica: Certifica oficialmente que te ubicas dentro de los mejores promedios ponderados de tu promoción o carrera.\n• Postulación a becas e intercambios: Requisito indispensable en becas nacionales e internacionales (PRONABEC, Santander, movilidad académica).\n• Convocatorias laborales competitivas: Valida tu rendimiento destacado para prácticas pre/profesionales y programas Trainee en grandes empresas o el Estado.\n• Admisión a posgrados y maestrías: Sustento de mérito académico para descuentos por rendimiento o exoneraciones de admisión.\n\n📌 Ruta para solicitarlo:\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/ -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Constancia de tercio, quinto, décimo superior – Carrera | Costo: S/ 55.00.\n\nREQUISITOS IMPORTANTES: \n\n-Estudiante debe estar dentro de la lista del TERCIO, QUINTO, DÉCIMO SUPERIOR.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)",
@@ -267,7 +267,7 @@ const tramites = [
   },
   {
     "id": "excel10",
-    "titulo": "CONSOLIDADO DE NOTAS",
+    "titulo": "Consolidado de Notas",
     "grupo": "documentarios",
     "descripcion": "Historial y registro de calificaciones: Detalla formalmente los cursos llevados, créditos aprobados y promedios finales obtenidos ciclo por ciclo.",
     "original": "📌 ¿Cual es el uso?:\n• Historial y registro de calificaciones: Detalla formalmente los cursos llevados, créditos aprobados y promedios finales obtenidos ciclo por ciclo.\n• Procesos de convalidación y traslados: Requisito principal para convalidar asignaturas o continuar estudios en otra institución educativa.\n• Verificación académica laboral: Sustento requerido por empresas públicas y privadas para corroborar asignaturas cursadas y rendimiento.\n• Trámites de graduación y titulación: Documento de verificación del avance curricular previo a la obtención del grado.\n\n📌 Ruta para solicitarlo:\n• Portal Certus -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes -> Documentario -> Consolidado de notas – CARRERAS\n* Costo: S/ 45.00 por ciclo (Paquete 6 ciclos: S/ 240.00). Selecciona los semestres (I al VI ciclo).\n\nREQUISITOS IMPORTANTES: \n\n-Estudiante debe haber culminado un ciclo completo para solicitar el consolidado de notas\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)",
@@ -296,7 +296,7 @@ const tramites = [
   },
   {
     "id": "excel11",
-    "titulo": "VISADO DE SÍLABOS - CARRERAS",
+    "titulo": "Visado de Sílabos - Carreras",
     "grupo": "documentarios",
     "descripcion": "Convalidación de estudios superiores: Documento indispensable sellado y firmado formalmente para convalidar asignaturas en otra universidad o instituto nacional e internacional.",
     "original": "📌  ¿Cual es el uso?:\n• Convalidación de estudios superiores: Documento indispensable sellado y firmado formalmente para convalidar asignaturas en otra universidad o instituto nacional e internacional.\n• Certificación oficial del plan de contenidos: Acredita competencias, horas lectivas, contenidos analíticos y créditos académicos de cada unidad didáctica.\n• Postulación a becas o posgrados internacionales: Sustento curricular exigido por entidades educativas externas para equivalencia de titulación.\n\n📌 Ruta para solicitarlo:\n• Portal Certus -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes -> Documentario -> Visado de sílabos – Carreras\n* Costo: S/ 45.00 por ciclo (Paquete 6 ciclos: S/ 240.00). Selecciona los semestres (I al VI ciclo).\n\nREQUISITOS IMPORTANTES: \n\n-Estudiante debe haber culminado un ciclo completo para solicitar los sílabos.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)",
@@ -324,7 +324,7 @@ const tramites = [
   },
   {
     "id": "excel12",
-    "titulo": "CERTIFICADO DE ESTUDIOS MINEDU - CARRERA",
+    "titulo": "Certificado de Estudios MINEDU - Carreras",
     "grupo": "documentarios",
     "descripcion": "Acreditación Oficial MINEDU: Documento con valor oficial del Ministerio de Educación que acredita asignaturas cursadas, notas y créditos aprobados.",
     "original": "📌 ¿Cual es el uso?:\n• Acreditación Oficial MINEDU: Documento con valor oficial del Ministerio de Educación que acredita asignaturas cursadas, notas y créditos aprobados.\n• Traslados e Instituciones Externas: Requisito legal indispensable para traslados de matrícula o continuidad de estudios en institutos y universidades.\n• Uso Nacional o Internacional: Certifica el nivel de estudios alcanzado en Perú o para trámites y visados académicos en el extranjero.\n\n📌 Ruta y condiciones:\n• Portal Certus -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes -> Documentario -> Certificado de estudios MINEDU – Carrera\n* Costo: S/ 90.00 por ciclo (Paquete 6 ciclos: S/ 480.00). \n* Entrega física en sede (SJL, SURCO, NORTE, AREQUIPA o ATE). \n*Indicar el tipo de trámite (Perú o el extranjero).\n*Documento se entrega el físico\n\nREQUISITOS IMPORTANTES: \n\n-Estudiante debe haber culminado un ciclo completo o toda la carrera. \n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Si lo quiere recoger un Apoderado requiere carta poder simple y copias de DNI.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)\n",
@@ -356,7 +356,7 @@ const tramites = [
   },
   {
     "id": "excel13",
-    "titulo": "DUPLICADO DE CERTIFICACIONES - PEC",
+    "titulo": "Duplicado de Certificaciones - PEC",
     "grupo": "documentarios",
     "descripcion": "Reposición de certificación: Otorga el certificado oficial de Programa de Educación Continua (PEC) en caso de pérdida, deterioro o si es que no le ha llegado el certificado en su momento.",
     "original": "📌  ¿Cual es el uso?:\n• Reposición de certificación: Otorga el certificado oficial de Programa de Educación Continua (PEC) en caso de pérdida, deterioro o si es que no le ha llegado el certificado en su momento.\n• Acreditación de competencias: Valida formalmente ante empresas y entidades los programas o cursos de educación continua culminados en la institución.\n\n📌 Ruta para solicitarlo:\n• Ingresa a tu Portal Certus: https://intranet.certus.edu.pe/ -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes\n• Categoría: Documentario | Servicio: Duplicado de certificaciones – PEC\n* Costo: S/ 55.00. Se envía a tu correo institucional.\n\nREQUISITOS IMPORTANTES: \n\n-Estudiante debe haber culminado el curso corto de manera aprobatoria.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.",
@@ -383,7 +383,7 @@ const tramites = [
   },
   {
     "id": "excel14",
-    "titulo": "CARTA DE COBRANZAS - NO ADEUDO",
+    "titulo": "Carta de Cobranzas - No Adeudo",
     "grupo": "documentarios",
     "descripcion": "Acreditación de saldo cero: Certifica oficialmente que el estudiante no mantiene deudas ni pendientes económicos registrados con la institución a la fecha de emisión.",
     "original": "📌  ¿Cual es el uso?:\n• Acreditación de saldo cero: Certifica oficialmente que el estudiante no mantiene deudas ni pendientes económicos registrados con la institución a la fecha de emisión.\n• Requisito para trámites institucionales: Documento indispensable para avanzar en procesos de graduación, titulación, traslados, retiro de documentos o culminación de carrera.\n• Sustento ante terceros: Respaldo legal y administrativo frente a entidades externas o empleadores que verifiquen ausencia de compromisos financieros.\n\n📌 Ruta para solicitarlo:\n• Portal Certus -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes -> Documentario -> Tema: Carta de Cobranzas - No Adeudo\n* Costo: S/ 25.00. Respuesta notificada directamente a tu correo institucional.\n\nREQUISITOS IMPORTANTES: \n\n-Estudiante no debe tener deuda.\n-Envía la solicitud y hace el pago inmediatamente.\n-Plazo máximo para pagar es de 48 horas.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)",
@@ -410,7 +410,7 @@ const tramites = [
   },
   {
     "id": "excel15",
-    "titulo": "EMISIÓN DE CERTIFICADO MODULAR - CARRERAS",
+    "titulo": "Emisión de Certificado Modular - Carreras",
     "grupo": "documentarios",
     "descripcion": "Acreditación de competencias intermedias: Certifica oficialmente la aprobación y dominio de un bloque o módulo técnico específico dentro del plan de estudios.",
     "original": "📌  ¿Cual es el uso?:\n• Acreditación de competencias intermedias: Certifica oficialmente la aprobación y dominio de un bloque o módulo técnico específico dentro del plan de estudios.\n• Inserción laboral temprana: Permite respaldar ante empresas tus conocimientos prácticos adquiridos antes de finalizar toda la carrera profesional.\n• Valor curricular: Funciona como sustento técnico en hojas de vida para postulaciones a puestos de trabajo del sector.\n\n📌 Ruta y condiciones:\n• Portal Certus -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes -> Documentario -> Tema: Certificado Modular\n* Costo: S/ 75.00 por cada módulo (cada 2 ciclos completados). \n* Entrega física en sedes autorizadas: Surco, Norte o Arequipa (registrar celular de contacto).\n\nREQUISITOS IMPORTANTES: \n\n-Estudiante debe haber culminado 2 ciclos consecutivos completos.\n-Envía la solicitud y tiene que esperar la respuesta para hacer el pago.\n-Plazo máximo para pagar es de 48 horas.\n-No debe contar con deuda.\n-Tiene que haber enviado por la app sus documentos de admisión (Certificado de estudios secundario, DNI vigente y Foto)",
@@ -439,7 +439,7 @@ const tramites = [
   },
   {
     "id": "excel16",
-    "titulo": "SOLICITUD DE CURSOS ADICIONALES (AMPLIACIÓN DE CRÉDITOS)",
+    "titulo": "Solicitud de cursos Adicionales (AMPLIACIÓN DE CRÉDITOS)",
     "grupo": "academicos",
     "descripcion": "Adelanto o nivelación académica: Permite matricular una unidad didáctica (curso) adicional a la carga regular del periodo académico para regularizar o acelerar el plan de estudios.",
     "original": "📌  ¿Cual es el uso?:\n• Adelanto o nivelación académica: Permite matricular una unidad didáctica (curso) adicional a la carga regular del periodo académico para regularizar o acelerar el plan de estudios.\n• Ampliación del límite crediticio: Gestiona la autorización institucional para exceder el tope de créditos habitual por semestre.\n\n📌 Ruta y condiciones:\n• Portal Certus -> Mis consultas y Solicitudes ✍🏼 -> Solicitudes -> Matrícula -> Tema: Solicitud de Cursos Adicionales (Ampliación de Créditos)\n* Límite: Máximo 1 unidad didáctica por periodo lectivo, sujeto a disponibilidad de vacantes.\n* Impacto financiero: Incrementa el costo de las cuotas de pensión desde la 2da hasta la última cuota del ciclo vigente.\n\nREQUISITOS IMPORTANTES: \n\n-Estudiante debe haberse inscrito al ciclo vigente\n-Estar al día en sus pagos ",
@@ -481,7 +481,6 @@ const tramites = [
 ];
 
 tramites.push(
-
     {
         id: 'matricula',
         grupo: 'academicos',
