@@ -42,13 +42,14 @@ position:relative;
 .card{
     background:white;
     padding:20px;
-    min-height:220px;    
+    min-height:180px;    
     border-radius:25px;
     box-shadow:0 10px 25px rgba(0,0,0,.08);
     transition:.3s;
     cursor:pointer;    
     position:relative;
-    overflow:hidden;   
+    overflow:hidden;
+    height:180px;    
 }
 .card:hover{
     transform:translateY(-10px);
@@ -58,14 +59,12 @@ position:relative;
     transform:scale(1.08);
 }    
 .card h3{
-font-size:24px;
-font-weight:800;
-line-height:1.2;
-margin-bottom:15px;
-margin-bottom:15px;
+    font-size:26px;
+    margin-bottom:15px;
+    font-weight:700;    
 }
 .card p{
-    font-size:13px;
+    font-size:15px;
     line-height:1.5;
     margin-bottom:30px;
 }
@@ -261,19 +260,22 @@ footer{
     gap:20px;
 }
 .card-text{
-    width:58%;
+    width:60%;
     z-index:2;
 }
 .card-body img{
-position:absolute;
-right:15px;
-bottom:15px;
-height:120px;
-width:auto;
-object-fit:contain;
-transition:.3s;
-opacity:.95;
-}
+    position:absolute;
+    bottom:10px;
+    right:10px;
+    width:110px;
+    height:auto;
+    opacity:.95;
+    width:120px;
+    height:auto;
+    max-width:120px;    
+    object-fit:contain;
+    transition:.3s;
+} 
 .card::after{
     content:"";
     position:absolute;
@@ -288,15 +290,9 @@ opacity:.95;
     background-size:10px 10px;
     opacity:.5;
 }
- .pregrado img{
-    height:120px;
-}
-.pec img{
-    height:130px;
-}
-.recursos img{
-    height:130px;
-}   
+    
+
+.team-entry{margin:24px 50px;padding:24px 30px;border-radius:22px;background:#eaf4ff;display:flex;align-items:center;justify-content:space-between;gap:20px;color:#003b78}.team-entry p{margin-top:6px}.team-links{display:flex;gap:10px;flex-wrap:wrap}.team-links a{background:#003b78;color:white;padding:12px 18px;border-radius:12px;text-decoration:none;font-weight:800}.team-links a:last-child{background:white;color:#003b78;border:1px solid #cbd5e1}.herramientas-grid{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}@media(max-width:850px){header{padding:20px}.logo{position:static;width:150px}nav{padding:0;gap:15px;flex-wrap:wrap;justify-content:flex-start}.hero h1{font-size:34px}.cards{grid-template-columns:1fr;padding:20px}.herramientas{padding:24px}.team-entry{margin:20px;flex-wrap:wrap}.search-box input{width:100%;font-size:16px}.search-box button{margin-left:-55px;width:48px;height:48px}}
 </style>
 
         
@@ -305,9 +301,9 @@ opacity:.95;
 <header>
 <img src="images/logo-certus-30.png" alt="Logo Certus" class="logo"> 
     <nav>
-        <a href="#">Inicio</a>
+        <a href="index.html">Inicio</a>
         <a href="#">Novedades</a>
-        <a href="#">Directorio</a>
+        <a href="RespAcad.html">Directorio</a>
     </nav>
     <div class="hero">
         <div class="hero-text">
@@ -321,8 +317,8 @@ opacity:.95;
                 Centraliza procedimientos, flujos, documentación y recursos para una atención eficiente y estandarizada.
             </p>
             <div class="search-box">
-                <input type="text" placeholder="¿Qué deseas consultar?">
-                <button>
+                <input id="portal-search" type="search" placeholder="¿Qué deseas consultar?" aria-label="Buscar accesos del portal">
+                <button id="portal-search-button" aria-label="Buscar">
                     🔍
                 </button>
             </div>
@@ -330,53 +326,42 @@ opacity:.95;
     </div>
 </header>
 <section class="cards">
-    <!-- PREGRADO -->
     <div class="card pregrado">
-        <div class="card-body">
-            <div class="card-text">
-                <h3>Mundo Pregrado</h3>
-                <p>
-                    Todo lo que necesitas para atender consultas de estudiantes de Pregrado.
-                </p>
-                <a href="Pregradov2.html">
-                    Ingresar →
-                </a>
-            </div>
-            <img src="images/Pregrado.png" alt="Pregrado">
-        </div>
+    <div class="card-body">
+    <div class="card-text">    
+    <div class="card-header">
+    <span class="card-icon">🌎</span>
+    <h3>Mundo Pregrado</h3>
+    <p>Todo lo que necesitas para atender consultas de estudiantes de Pregrado.</p>
+    <a href="Pregradov2.html">
+    Ingresar →
+    </a>
     </div>
-    <!-- PEC -->
+    <img src="images/Pregrado.png" alt="Pregrado">
+    </div>
+    </div>
+    </div>
     <div class="card pec">
-        <div class="card-body">
-            <div class="card-text">
-                <h3>Mundo PEC</h3>
-                <p>
-                    Recursos y herramientas para atender consultas de Educación Continua.
-                </p>
-                <a href="pec.html">
-                    Ingresar →
-                </a>
-            </div>
-            <img src="images/Pec.png" alt="PEC">
-        </div>
+        <h3>🌎 Mundo PEC</h3>
+        <p>
+            Recursos y herramientas para atender consultas de Educación Continua.
+        </p>
+        <a href="pec.html">
+            Ingresar →
+        </a>
     </div>
-    <!-- RECURSOS -->
     <div class="card recursos">
-        <div class="card-body">
-            <div class="card-text">
-                <h3>Recursos Generales</h3>
-                <p>
-                    Información general y recursos transversales para todos los asesores.
-                </p>
-                <a href="servicios.html">
-                    Ingresar →
-                </a>
-            </div>
-            <img src="images/Surco.png" alt="Surco">
+        <h3>🌐 Recursos Institucionales</h3>
+        <p>
+            Información general y recursos transversales para todos los asesores.
+        </p>
+        <a href="servicios.html">
+            Ingresar →
+        </a>
     </div>
-    </div>
+
 </section>
-<section class="herramientas">
+<section class="team-entry"><div><h2>Gestión del equipo</h2><p>Consulta horarios, refrigerios, vacaciones y días libres.</p></div><div class="team-links"><a href="equipo.html">Consultar programación →</a><a href="admin-equipo.html">Administración</a></div></section><section class="herramientas">
     <h2>⚡ Herramientas del Asesor</h2>
     <div class="herramientas-grid">
         <a href="Plantillas.html" class="tool-card">
@@ -395,7 +380,7 @@ opacity:.95;
             <span>👨‍🏫</span>
             <h3>Responsables Académicos</h3>
         </a>
-        <a href="https://login.chattigo.com/pages/login" class="tool-card" target="_blank" rel="noopener noreferrer">
+        <a href="https://login.chattigo.com/pages/login" rel="noopener noreferrer" class="tool-card" target="_blank">
             <span>💬</span>
             <h3>Chattigo</h3>
         </a>
@@ -430,6 +415,8 @@ month:'long',
 year:'numeric'
 }
 );
+
+const search=document.getElementById('portal-search');function filterPortal(){const q=search.value.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');document.querySelectorAll('.card,.tool-card,.team-entry').forEach(el=>{el.style.display=el.textContent.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').includes(q)?'':'none'})}if(search){search.addEventListener('input',filterPortal);document.getElementById('portal-search-button')?.addEventListener('click',filterPortal)}
 </script>
 </body>
 </html>
